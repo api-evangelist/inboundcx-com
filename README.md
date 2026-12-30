@@ -64,5 +64,162 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Inbound CX is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://inboundcx.com/
+Inbound CX provides a cloud‑based phone system tailored for small service businesses in Quebec, offering bilingual support. Users get a single published phone number, customizable call menus, and the ability to answer calls via a web or desktop app. The platform includes contacts and messaging features, with plans ranging from Starter to Pro and Business. It focuses on simplicity, local compliance, and integrates with existing workflows without requiring a sandbox or SDK.
+
+**Areas:** Company · PhoneSystem · SmallBusiness · Quebec · Bilingual
+
+## Inbound CX on APIs.io
+
+Everything profiled for Inbound CX is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/inboundcx-com/](https://apis.io/providers/inboundcx-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (8)
+
+- [Inbound CX Calls API](https://apis.io/apis/inboundcx-com/inboundcx-com-calls-api/) — Completed and in-progress calls, read-only.
+- [Inbound CX Campaigns API](https://apis.io/apis/inboundcx-com/inboundcx-com-campaigns-api/) — Outbound campaigns: their contact lists, call attempts and agent scripts. Requires the opt-in `campaigns.manage` scope and a plan with outbound campaigns.…
+- [Inbound CX Contacts API](https://apis.io/apis/inboundcx-com/inboundcx-com-contacts-api/) — The organization's shared directory.
+- [Inbound CX Evaluations API](https://apis.io/apis/inboundcx-com/inboundcx-com-evaluations-api/) — The Evaluations API from Inbound CX, for evaluations.
+- [Inbound CX Me API](https://apis.io/apis/inboundcx-com/inboundcx-com-me-api/) — The Me API from Inbound CX, for me.
+- [Inbound CX Messages API](https://apis.io/apis/inboundcx-com/inboundcx-com-messages-api/) — Text conversations, grouped by external number.
+- [Inbound CX Openapi.json API](https://apis.io/apis/inboundcx-com/inboundcx-com-openapi-json-api/) — The Openapi.json API from Inbound CX, for openapi.json.
+- [Inbound CX Scripts API](https://apis.io/apis/inboundcx-com/inboundcx-com-scripts-api/) — The Scripts API from Inbound CX, for scripts.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Inboundcx Com Webhooks](https://apis.io/asyncapis/inboundcx-com/inboundcx-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Inbound CX Agentic Access](https://apis.io/agentic-access/inboundcx-com/inboundcx-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CallDisposition](https://apis.io/schemas/inboundcx-com/inboundcx-com-call-disposition/)
+- [CampaignContactDetail](https://apis.io/schemas/inboundcx-com/inboundcx-com-campaign-contact-detail/)
+- [CampaignContactsAdded](https://apis.io/schemas/inboundcx-com/inboundcx-com-campaign-contacts-added/)
+- [ContactCreated](https://apis.io/schemas/inboundcx-com/inboundcx-com-contact-created/)
+- [Me](https://apis.io/schemas/inboundcx-com/inboundcx-com-me/)
+- [RecordingPauseResult](https://apis.io/schemas/inboundcx-com/inboundcx-com-recording-pause-result/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Inboundcx Com Context](https://apis.io/jsonld/inboundcx-com/inboundcx-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Inbound CX API Rules](https://apis.io/rules/inboundcx-com/inboundcx-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Inbound CX Authentication](https://apis.io/security/inboundcx-com/inboundcx-com-authentication/)
+- [Inbound CX Domain Security](https://apis.io/security/inboundcx-com/inboundcx-com-domain-security/)
+- [Inbound CX Vulnerability Disclosure](https://apis.io/security/inboundcx-com/inboundcx-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Inbound CX Plans Pricing](https://apis.io/plans/inboundcx-com/inboundcx-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://inboundcx.com/)
+- [Documentation](https://inboundcx.com/developers/api)
+- [Getting started](https://inboundcx.com/university/account-setup)
+- [API reference](https://inboundcx.com/developers)
+- [Pricing](https://inboundcx.com/pricing)
+- [Support](https://inboundcx.com/support)
+- [Changelog](https://inboundcx.com/changelog)
+- [Blog](https://inboundcx.com/blog)
+- [Security](https://inboundcx.com/legal/vulnerability-disclosure)
+- [Terms of service](https://inboundcx.com/legal/terms)
+- [Privacy policy](https://inboundcx.com/legal/privacy)
+- [GitHub](https://github.com/InboundCX)
+- [Status](https://status.inboundcx.com/)
+
+## API Evangelist rating
+
+**Kin Score 66.9** — exemplar · rubric 0.46.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.7 |
+| Contract quality | 70.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 52.8 |
+| Access clarity | 59.1 |
+
+**Agent readiness 39.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 30.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/inboundcx-com/](https://apis.io/providers/inboundcx-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Inbound CX: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/inboundcx-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
